@@ -1,0 +1,11 @@
+department_id,name,floor,head_doctor
+1,Cardiology,7,136
+2,Neurology,5,466
+3,Orthopedics,3,187
+4,Pediatrics,8,30
+5,Oncology,5,67
+6,General,1,311
+7,Radiology,9,418
+8,Pathology,5,379
+9,Emergency,3,299
+10,Dermatology,6,412
